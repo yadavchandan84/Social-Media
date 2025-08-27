@@ -56,7 +56,7 @@ Built with **React Hooks** (`useReducer`, `useCallback`) and **Context API** for
 
 1. **Clone the repo:**
 
-   git clone https://github.com/Ramnath-DTU/Social-Media-App.git
+   git clone https://github.com/yadavchandan84/Social-Media.git
  
 2. **Install dependencies:**
 
@@ -84,8 +84,5 @@ Built with **React Hooks** (`useReducer`, `useCallback`) and **Context API** for
 
 ## 🙌 Author  
 
-👨‍💻 **Ramnath**  
-📧 [ramnath2544@gmail.com](mailto:ramnath2544@gmail.com)  
-
-
-
+👨‍💻 **Chandan**  
+📧 Email: yadavchandan6103@gmail.com  
